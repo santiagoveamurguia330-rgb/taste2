@@ -1,0 +1,200 @@
+echo "# taste2" >> README.md 
+git init 
+git add README.md 
+git commit -m "primeiro commit" 
+git branch -M main 
+git remote add origin https://github.com/santiagoveamurguia330-rgb/taste2.git
+ git push -u origin main
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ink by Luna</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body{
+      background:#000;
+      color:white;
+      font-family:Arial;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <section class="min-h-screen flex items-center justify-center text-center px-6 bg-gradient-to-b from-zinc-900 to-black">
+    <div class="max-w-3xl">
+
+      <p class="uppercase tracking-[6px] text-zinc-400 mb-4 text-sm">
+        Estúdio de Tattoo
+      </p>
+
+      <h1 class="text-6xl font-bold mb-6">
+        Ink by Luna
+      </h1>
+
+      <p class="text-zinc-300 text-xl mb-8 leading-relaxed">
+        Tattoos exclusivas, traços finos e arte personalizada.
+        Agende sua sessão online.
+      </p>
+
+      <div class="flex gap-4 justify-center flex-wrap">
+
+        <button class="bg-white text-black px-8 py-4 rounded-2xl font-bold hover:scale-105 duration-300">
+          Agendar Horário
+        </button>
+
+        <button class="border border-zinc-700 px-8 py-4 rounded-2xl hover:bg-zinc-900 duration-300">
+          Ver Portfólio
+        </button>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="py-20 px-6 bg-zinc-950">
+
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+
+      <div>
+
+        <h2 class="text-4xl font-bold mb-6">
+          Sobre o Estúdio
+        </h2>
+
+        <p class="text-zinc-300 leading-relaxed mb-4">
+          Especializada em fine line, blackwork e tattoos minimalistas.
+        </p>
+
+        <p class="text-zinc-500 leading-relaxed">
+          Atendimento personalizado e ambiente confortável.
+        </p>
+
+      </div>
+
+      <div class="bg-zinc-900 rounded-3xl h-80 flex items-center justify-center border border-zinc-800">
+        <span class="text-zinc-500">
+          Foto da tatuadora
+        </span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="py-20 px-6 bg-black">
+
+    <div class="max-w-6xl mx-auto">
+
+      <div class="text-center mb-14">
+
+        <h2 class="text-4xl font-bold mb-4">
+          Serviços
+        </h2>
+
+        <p class="text-zinc-400">
+          Escolha seu estilo.
+        </p>
+
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+
+        <div class="bg-zinc-950 border border-zinc-800 rounded-3xl p-8">
+          <h3 class="text-2xl font-bold mb-4">Fine Line</h3>
+          <p class="text-zinc-400">Traços delicados e minimalistas.</p>
+        </div>
+
+        <div class="bg-zinc-950 border border-zinc-800 rounded-3xl p-8">
+          <h3 class="text-2xl font-bold mb-4">Blackwork</h3>
+          <p class="text-zinc-400">Arte marcante com tinta preta.</p>
+        </div>
+
+        <div class="bg-zinc-950 border border-zinc-800 rounded-3xl p-8">
+          <h3 class="text-2xl font-bold mb-4">Personalizada</h3>
+          <p class="text-zinc-400">Tattoo criada especialmente pra você.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- AGENDAMENTO -->
+  <section class="py-20 px-6 bg-zinc-950">
+
+    <div class="max-w-4xl mx-auto bg-black border border-zinc-800 rounded-[30px] p-10">
+
+      <div class="text-center mb-10">
+
+        <h2 class="text-4xl font-bold mb-4">
+          Agende Sua Sessão
+        </h2>
+
+        <p class="text-zinc-400">
+          Preencha as informações abaixo.
+        </p>
+
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+
+        <input
+          type="text"
+          placeholder="Seu nome"
+          class="bg-zinc-900 border border-zinc-700 rounded-2xl px-5 py-4 outline-none"
+        />
+
+        <input
+          type="tel"
+          placeholder="WhatsApp"
+          class="bg-zinc-900 border border-zinc-700 rounded-2xl px-5 py-4 outline-none"
+        />
+
+        <input
+          type="date"
+          class="bg-zinc-900 border border-zinc-700 rounded-2xl px-5 py-4 outline-none"
+        />
+
+        <select class="bg-zinc-900 border border-zinc-700 rounded-2xl px-5 py-4 outline-none">
+          <option>Escolha o serviço</option>
+          <option>Fine Line</option>
+          <option>Blackwork</option>
+          <option>Personalizada</option>
+        </select>
+
+      </div>
+
+      <textarea
+        rows="5"
+        placeholder="Descreva sua tattoo"
+        class="w-full mt-6 bg-zinc-900 border border-zinc-700 rounded-2xl px-5 py-4 outline-none"
+      ></textarea>
+
+      <button class="w-full mt-6 bg-white text-black py-4 rounded-2xl font-bold hover:scale-[1.01] duration-300">
+        Confirmar Agendamento
+      </button>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-zinc-900 py-10 text-center text-zinc-500">
+
+    <p>
+      © 2026 Ink by Luna
+    </p>
+
+    <p class="mt-2 text-sm">
+      Instagram: @inkbyluna
+    </p>
+
+  </footer>
+
+</body>
+</html>
